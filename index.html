@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K AI Medical Suite</title>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.2.0",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+        "react/": "https://aistudiocdn.com/react@^19.2.0/",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
+        "jspdf": "https://aistudiocdn.com/jspdf@^3.0.3",
+        "html2canvas": "https://aistudiocdn.com/html2canvas@^1.4.1"
+      }
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            keyframes: {
+              'cube-spin': {
+                '0%': { transform: 'rotateX(-25deg) rotateY(25deg)' },
+                '50%': { transform: 'rotateX(-25deg) rotateY(205deg)' },
+                '100%': { transform: 'rotateX(-25deg) rotateY(385deg)' },
+              },
+              'pulse-mic': {
+                '0%, 100%': {
+                  boxShadow: '0 0 0 0 rgba(239, 68, 68, 0.7)',
+                },
+                '70%': {
+                  boxShadow: '0 0 0 10px rgba(239, 68, 68, 0)',
+                },
+              },
+            },
+            animation: {
+              'cube-spin': 'cube-spin 12s infinite ease-in-out',
+              'pulse-mic': 'pulse-mic 2s infinite',
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      /* For hiding the scrollbar on the textarea but keeping functionality */
+      textarea::-webkit-scrollbar {
+        width: 0 !important
+      }
+      textarea {
+        overflow: -moz-scrollbars-none;
+        -ms-overflow-style: none;
+      }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
